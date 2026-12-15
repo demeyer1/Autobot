@@ -1,12 +1,26 @@
-# AutoBot: the self-improving agent harness for ChatGPT and Codex
+# AutoBot | Voice and computer use for ChatGPT and Codex on Mac
 
-AutoBot is an open-source (MIT) agent harness that loads into a ChatGPT or Codex local Project on your Mac. It adds on-disk memory, privacy zones and an independent completion validator, and ranks #1 on the AssistantBench leaderboard.
+I've been giving my Mac work to do by voice for months. The [first public version of AutoBot](https://github.com/demeyer1/Autobot/releases/tag/v0.1.0) shipped in August 2026 as AutoAssist. It already used ChatGPT Voice and Computer Use, saved assignments on disk and required a separate check of the work.
+
+If I ask for prep on six meetings and get five briefs back, I want to know which meeting is missing.
+
+AutoBot is an open-source harness for ChatGPT and Codex. It keeps the original request, what's finished and what still needs checking in your local Project.
 
 [![Start the 3-step Mac setup](https://img.shields.io/badge/START%20SETUP-3--STEP%20MAC%20GUIDE-0969DA?style=for-the-badge&labelColor=0969DA)](#setup-and-installation)
 
 <!-- AUTOBOT:RELEASE:START -->
 **Current release:** [AutoBot v0.5.0](https://github.com/demeyer1/Autobot/releases/tag/v0.5.0). [Download and verify the release](https://github.com/demeyer1/Autobot/releases/tag/v0.5.0).
 <!-- AUTOBOT:RELEASE:END -->
+
+## AutoBot vs. OpenAI Skydive
+
+[OpenAI Skydive](https://openai.com/index/meet-skydive/) lets you steer your Mac in real time by voice or text. If I wanted help finding a setting in an unfamiliar app, I'd start there.
+
+For the work I hand off, I find Skydive on its own more limited. AutoBot saves the assignment and the next unfinished step in my local Project. It requires a separate check of the result. If I start another chat in the same Project tomorrow, I can pick up where I left off.
+
+[AutoBot v0.5.0](https://github.com/demeyer1/Autobot/releases/tag/v0.5.0) includes six skills. Start with Finish the Mission to track the work and Delegate and Verify to check it. Work that continues after you leave Voice needs a supported task running on an available Mac.
+
+Using Gemini? [Here's how I gave Gemini control of my Mac.](https://github.com/demeyer1/autobot-gemini)
 
 | Benchmark | AutoBot result | Comparison |
 | --- | ---: | --- |
@@ -139,6 +153,10 @@ The legacy `autoassist` command remains available for existing installations. Ru
 
 ## FAQ
 
+### Is AutoBot an open-source alternative to OpenAI Skydive?
+
+For delegated Mac tasks, yes. AutoBot is an independent, MIT-licensed harness for ChatGPT and Codex. It uses the host app's Voice and Computer Use capabilities and adds persistent project memory, checkpoints and completion checks. Skydive has its own real-time interface. AutoBot doesn't require Skydive.
+
 ### What is an AI agent harness?
 
 An agent harness supplies the operating rules, memory, tools, state and verification around a model. AutoBot adds those controls to a native ChatGPT or Codex local Project instead of replacing the host with another agent interface.
@@ -206,6 +224,16 @@ On the Mac, open ChatGPT and sign in to the same account and workspace you use o
 Review [privacy](PRIVACY.md) and [security](SECURITY.md) before connecting sensitive accounts. Keep authentication and recovery codes on a separate device. For upgrades, repair, removal or a paused setup, use the [installation guide](docs/INSTALL.md) or ask AutoBot to continue first-time setup from its saved progress.
 
 ## First magic moments
+
+### Pick up an interrupted task
+
+> Use only this sample schedule. At 9 I have a design review to choose a supplier. At 11 I have a meeting with no agenda. Save a short prep note for the first meeting and a checkpoint for the second. Stop there. Don't open my calendar or contact anyone.
+
+Start a fresh chat in the same Project. Leave the schedule out of the second prompt.
+
+> Resume the sample meeting prep. What did you finish, what's missing and what do you need from me?
+
+Look for the missing 11 a.m. agenda. AutoBot should flag the gap without inventing one.
 
 ### Make AutoBot sound like me
 
