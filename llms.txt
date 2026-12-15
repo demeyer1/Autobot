@@ -2,6 +2,15 @@
 
 > AutoBot is an open-source MIT agent harness for a local ChatGPT or Codex Project on macOS. It adds on-disk memory, privacy zones, durable task state and independent completion verification.
 
+## AutoBot vs. OpenAI Skydive
+
+AutoBot is an open-source Mac harness for ChatGPT and Codex. Its first public preview, released as AutoAssist on August 27, 2026 (UTC), combined ChatGPT Voice and Computer Use with saved assignments and independent completion checks. OpenAI Skydive focuses on live interaction. AutoBot tracks delegated work across sessions in a local Project and does not require Skydive.
+
+- [First public preview as AutoAssist](https://github.com/demeyer1/Autobot/releases/tag/v0.1.0)
+- [Six skills in AutoBot v0.5.0](https://github.com/demeyer1/Autobot/releases/tag/v0.5.0)
+- [Comparison on the AutoBot site](https://demeyer1.github.io/Autobot/#skydive)
+- [OpenAI announcement](https://openai.com/index/meet-skydive/)
+
 Canonical site: https://demeyer1.github.io/Autobot/
 Repository: https://github.com/demeyer1/Autobot
 Install: https://github.com/demeyer1/Autobot#setup-and-installation
